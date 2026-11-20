@@ -1,6 +1,6 @@
 variable "ami_id" {
   type        = string
-  default     = "ami-0055977a6e828a4f4"
+  #default     = "ami-0055977a6e828a4f4"
   description = "AMI ID of the EC2 instance"
 }
 
@@ -8,6 +8,11 @@ variable "instance_type" {
   type        = string
   default     = "t3.micro"
   description = "instance type of the EC2 instance"
+
+  validation {
+    condition     = contains(["t3.small", "t3.micro", "t3.medium"], var.environment)
+    error_message = "Environment must be dev, uat, or prod."
+  }
 }
 
 
@@ -30,7 +35,7 @@ variable "cidr_blocks" {
 
 variable "from_port" {
   type = number
-  default = 0
+  #default = 0
 }
   
   
