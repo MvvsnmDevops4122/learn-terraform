@@ -23,7 +23,7 @@ resource "aws_instance" "roboshop-mongodb" {
 resource "aws_security_group" "roboshop-mongodb" {
 
   # Security Group details
-  name        = "roboshop-mongodb-sg"
+  name        = "roboshop-sg"
   description = "Allow TLS inbound traffic and all outbound traffic"
 
   # ----------------------------------------------

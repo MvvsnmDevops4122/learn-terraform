@@ -4,7 +4,7 @@
 # --------------------------------------------------
 variable "instance_type" {
    type = string
-   default = "t3.micro"
+   #default = "t3.micro"
    description = "EC2 instance type for the RoboShop MongoDB server"
 
      # Validate the provided instance type

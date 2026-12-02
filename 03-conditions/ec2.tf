@@ -17,8 +17,8 @@ resource "aws_instance" "conditions" {
 
 # Create a Security Group
 resource "aws_security_group" "conditions" {
-  name        = "roboshop-conditions-sg"
-  description = "Allow TLS inbound traffic and all outbound traffic"
+  name        = "conditions-sg"
+  description = "Allow all inbound traffic and all outbound traffic"
 
   # Allow all inbound traffic
   ingress {
@@ -38,6 +38,6 @@ resource "aws_security_group" "conditions" {
 
   # Add tags to the Security Group
   tags = {
-    Name = "roboshop-conditions"
+    Name = "conditions-sg"
   }
 }
